@@ -16,3 +16,5 @@ Disclaimers
 I am not the creator of of any indivual miner software used in any of these guides.
 
 This is an installation guide to install an Nvidia miner and I will not be responsible/liable for any damages once in use.
+
+Continuing any further with the use of this guide to you are agreeing that you are accepting the terms of the disclaimer and accept the disclaimer in it's entirety. 
